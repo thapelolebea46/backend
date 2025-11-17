@@ -14,7 +14,7 @@ router.post("/", async (req, res) => {
   }
 });
 
-// Get All Tenants
+// Get All Tenants from the database mongoDB
 router.get("/", async (req, res) => {
   const tenants = await Tenant.find();
   res.json(tenants);
