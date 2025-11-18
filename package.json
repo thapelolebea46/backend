@@ -2,6 +2,14 @@
   "name": "backend",
   "version": "1.0.0",
   "description": "backend",
+  "homepage": "https://github.com/thapelolebea46/backend#readme",
+  "bugs": {
+    "url": "https://github.com/thapelolebea46/backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thapelolebea46/backend.git"
+  },
   "license": "ISC",
   "author": "Thapelo",
   "type": "commonjs",
